@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Xian G. Mernilo, IT student.">
+  <title>Xian G. Mernilo | Portfolio</title>
+  <link rel="icon" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav wrap" aria-label="Main">
+      <a class="logo" href="index.html">Xian<span>.</span></a>
+      <button id="menu-btn" class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      <ul id="menu" class="menu">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="certificates.html">Certificates</a></li>
+        <li><a class="pill" href="index.html#contact">Get in touch <i aria-hidden="true">&rarr;</i></a></li>
+        <li><button id="theme-btn" class="icon-btn" aria-label="Switch light or dark mode">&#9680;</button></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="home" class="hero">
+            <div class="wrap hero-inner">
+        <div class="hero-main">
+          <p class="hello">Hey, I'm Xian, an</p>
+          <h1>IT Student<br>&amp; Web Builder</h1>
+        </div>
+        <img class="photo" src="c:\Users\pc\Downloads\profile.jpg" onerror="this.onerror=null;this.src='images/photo.svg'" alt="Photo of Xian G. Mernilo">
+        <div class="hero-side">
+          <p class="lead">Simple sites should still feel special.</p>
+          <p>I'm learning to build friendly websites. Off the screen, I bake, cook and play games.</p>
+          <p><a class="pill" href="#projects">See my projects <i aria-hidden="true">&rarr;</i></a></p>
+        </div>
+        <ol class="numbers">
+          <li><b>#01</b>HTML and CSS</li>
+          <li><b>#02</b>JavaScript basics</li>
+          <li><b>#03</b>Responsive design</li>
+          <li><b>#04</b>Git and Vercel</li>
+        </ol>
+      </div>
+    </section>
+
+    <div class="band" aria-hidden="true">
+      <div class="marquee"><span>Baking</span><span>Cooking</span><span>Gaming</span><span>Coding</span><span>Baking</span><span>Cooking</span><span>Gaming</span><span>Coding</span><span>Baking</span><span>Cooking</span><span>Gaming</span><span>Coding</span><span>Baking</span><span>Cooking</span><span>Gaming</span><span>Coding</span></div>
+    </div>
+
+    <section id="about" class="section wrap split">
+      <div>
+        <p class="eyebrow">About me</p>
+        <h2 class="big">Mixing curiosity with a little code</h2>
+      </div>
+      <div>
+        <p class="lead">I'm Xian G. Mernilo, an Information Technology student in IJY21.</p>
+        <p class="muted">I enjoy turning an idea into a page that people can click and use. Baking taught me to follow steps carefully and to try again when something flops, which helps a lot with code.</p>
+        <p><a class="pill solid" href="#contact">Get in touch <i aria-hidden="true">&rarr;</i></a></p>
+      </div>
+    </section>
+
+    <section id="projects" class="section wrap">
+      <h2>Projects and skills</h2>
+      <div class="grid">
+        <article class="card">
+          <img src="images/recipe.svg" alt="Recipe Scaler preview">
+          <div class="card-body">
+            <h3>Recipe Scaler</h3>
+            <p>Change the number of servings and the pancake ingredients adjust.</p>
+            <p class="tags">HTML · CSS · JavaScript</p>
+            <a href="recipe.html">Try it &rarr;</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/game.svg" alt="Memory Match preview">
+          <div class="card-body">
+            <h3>Memory Match</h3>
+            <p>A small card game: find all the matching food pairs.</p>
+            <p class="tags">HTML · CSS Grid · JavaScript</p>
+            <a href="game.html">Play &rarr;</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/site.svg" alt="This Portfolio preview">
+          <div class="card-body">
+            <h3>This Portfolio</h3>
+            <p>A responsive site with dark mode and a certificate slider.</p>
+            <p class="tags">HTML · CSS · JavaScript</p>
+            <a href="https://github.com/Xianny-Git">My GitHub &rarr;</a>
+          </div>
+        </article>
+      </div>
+      <h3>Skills</h3>
+      <ul class="chips">
+        <li>HTML</li><li>CSS</li><li>Basic JavaScript</li><li>Git and GitHub</li><li>Vercel</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section wrap">
+      <h2>Contact</h2>
+      <p>Send me a message, or find me online.</p>
+      <p class="links">
+        <a href="mailto:merniloxian@gmail.com">merniloxian@gmail.com</a>
+        <a href="https://github.com/Xianny-Git" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.facebook.com/xian.mernilo.5/" target="_blank" rel="noopener">Facebook</a>
+      </p>
+      <form id="contact-form" class="box">
+        <label for="name">Your name</label>
+        <input id="name" required>
+        <label for="message">Message</label>
+        <textarea id="message" rows="4" required></textarea>
+        <button class="btn" type="submit">Open in email app</button>
+      </form>
+    </section>
+  </main>
+  <footer class="footer">&copy; 2026 Xian G. Mernilo</footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

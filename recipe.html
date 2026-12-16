@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Scale a pancake recipe.">
+  <title>Recipe Scaler | Xian</title>
+  <link rel="icon" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav wrap" aria-label="Main">
+      <a class="logo" href="index.html">Xian<span>.</span></a>
+      <button id="menu-btn" class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      <ul id="menu" class="menu">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="certificates.html">Certificates</a></li>
+        <li><a class="pill" href="index.html#contact">Get in touch <i aria-hidden="true">&rarr;</i></a></li>
+        <li><button id="theme-btn" class="icon-btn" aria-label="Switch light or dark mode">&#9680;</button></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="section wrap narrow">
+    <h1>Recipe Scaler</h1>
+    <div class="box">
+      <label for="servings">Servings</label>
+      <input id="servings" type="number" min="1" max="50" value="4">
+      <ul id="ingredients">
+        <li data-base="200" data-unit="g">flour</li>
+        <li data-base="2" data-unit="">eggs</li>
+        <li data-base="300" data-unit="ml">milk</li>
+        <li data-base="2" data-unit="tbsp">sugar</li>
+      </ul>
+    </div>
+  </main>
+  <footer class="footer">&copy; 2026 Xian G. Mernilo</footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

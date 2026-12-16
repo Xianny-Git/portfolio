@@ -9,7 +9,7 @@ menu.querySelectorAll("a").forEach(link => link.addEventListener("click", () => 
   menuBtn.setAttribute("aria-expanded", "false");
 }));
 
-// Dark by default, with a light option (remembered if the browser allows it)
+// Default na daan and dark mode, with light option (pag allowed ang site)
 const root = document.documentElement;
 try { if (localStorage.getItem("theme") === "light") root.classList.add("light"); } catch (e) {}
 document.getElementById("theme-btn").addEventListener("click", () => {
@@ -17,7 +17,7 @@ document.getElementById("theme-btn").addEventListener("click", () => {
   try { localStorage.setItem("theme", light ? "light" : "dark"); } catch (e) {}
 });
 
-// Contact form: opens the visitor's email app
+// Contact form: opens the visitor's email app (unfinished)
 const form = document.getElementById("contact-form");
 if (form) form.addEventListener("submit", event => {
   event.preventDefault();
@@ -55,7 +55,7 @@ if (slider) {
   });
 }
 
-// Recipe scaler (base recipe serves 4)
+// Recipe scaler (default base recipe: 4)
 const servings = document.getElementById("servings");
 if (servings) {
   const items = [...document.querySelectorAll("#ingredients li")];
@@ -71,7 +71,7 @@ if (servings) {
   update();
 }
 
-// Memory game
+// Sandbox minigame (lingaw2 ra tungod sa previous project)
 const board = document.getElementById("board");
 if (board) {
   const foods = ["🍰", "🍪", "🍩", "🧁", "🍕", "🍜"];
@@ -122,7 +122,7 @@ if (board) {
   start();
 }
 
-// Fade sections in as they scroll into view
+// Mu fade sections in as they scroll into view
 if ("IntersectionObserver" in window) {
   const watcher = new IntersectionObserver(entries => entries.forEach(entry => {
     if (!entry.isIntersecting) return;

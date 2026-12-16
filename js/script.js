@@ -23,9 +23,10 @@ if (form) form.addEventListener("submit", event => {
   event.preventDefault();
   const name = document.getElementById("name").value;
   const message = document.getElementById("message").value;
-  location.href = "mailto:merniloxian@gmail.com?subject=" +
-    encodeURIComponent("Portfolio message from " + name) +
-    "&body=" + encodeURIComponent(message);
+ const url = "https://mail.google.com/mail/?view=cm&fs=1&to=merniloxian@gmail.com" +
+  "&su=" + encodeURIComponent("Portfolio message from " + name) +
+  "&body=" + encodeURIComponent(message);
+window.open(url, "_blank", "noopener");
 });
 
 // Certificate slider

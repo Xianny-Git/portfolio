@@ -18,6 +18,7 @@ document.getElementById("theme-btn").addEventListener("click", () => {
 });
 
 // Contact form: opens the visitor's email app (unfinished)
+// *Updated: Gi limit nalang pa gmail. Once button is presssed, mu direct sa personal Gmail compose. (depend if logged in sa site or mu open Gmail app for mobile)
 const form = document.getElementById("contact-form");
 if (form) form.addEventListener("submit", event => {
   event.preventDefault();
